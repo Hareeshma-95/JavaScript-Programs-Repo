@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Asynchronous JavaScript</title>
+    
+    <script>
+        function fruit(){
+           document.write("Apple" +"<br>"); 
+        //    apple will be executed immediately
+
+setTimeout(() => {
+    document.writeln("Orange" +"<br>");
+}, 3000); 
+// here Browser starts the timer. JavaScript does not wait.
+
+ document.writeln("Grapes");
+//  grapes will be executed immediately
+        }
+        fruit(); 
+        // function call
+
+    </script>
+</head>
+<body>
+
+   
+
+
+</body>
+</html>
