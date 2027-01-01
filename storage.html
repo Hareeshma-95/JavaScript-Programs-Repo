@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local storage</title>
+    <script>
+        // set starting 
+        if (!localStorage.getItem('counter'))
+        localStorage.setItem('counter',0);
+
+        // load current value of counter
+        document.addEventListener('DOMContentLoaded', ()=>{
+            document.querySelector('#counter').innerHTML=localStorage.getItem('counter');
+            // count everytime button is clicked
+            document.querySelector('button').onclick=()=>{
+                let counter =localStorage.getItem('counter');
+                counter++;
+            // update counter
+                document.querySelector('#counter').innerHTML=counter;
+                localStorage.setItem('counter', counter);
+            }
+        });
+    </script>
+</head>
+<body>
+    <h1 id="counter"></h1>
+    <button>Onclick !</button>
+</body>
+</html>
